@@ -12,9 +12,8 @@ Code and supporting results for the course report on **Continuation Calibration 
 | Table 1 · Main comparison | [main.csv](results/main.csv) |
 | Table 2 · Estimator ablation | [ablation.csv](results/ablation.csv) |
 | Figure 3 · Training success curves | [training_curves.pdf](results/training_curves.pdf) |
-| Historical ConCal training runs | [ConCal results and W&B log index](https://github.com/Yingjian-Chen/ConCal/blob/79e82ebcc95692e36ae4dc24b083cd5682edbf1d/README.md#3-results) |
 
-The CSVs contain the report's aggregate means and sample standard deviations. ALFWorld and WebShop success are percentages. WebShop task score is the mean product-match score multiplied by 100. The report uses GRPO, GiGPO, and GraphGPO as comparison methods. The training scripts in this repository cover ConCal and the three estimator ablations. The historical log index links the ConCal runs by benchmark and model. Keep the newly generated per-run logs when repeating experiments.
+The [results directory](results/) contains the report's aggregate means, sample standard deviations, and training curves. ALFWorld and WebShop success are percentages. WebShop task score is the mean product-match score multiplied by 100. The report uses GRPO, GiGPO, and GraphGPO as comparison methods. The training scripts cover ConCal and the three estimator ablations.
 
 ## 1. Set up an environment
 
@@ -128,6 +127,6 @@ python scripts/replay_rollout.py --benchmark alfworld path/to/step_000005.npz
 
 The replay reports the fraction of recorded successors whose incoming-transition pool contains more than one trajectory, and how much the estimated values change relative to Own-MC. It operates on a fixed rollout and measures changes in action-value estimates.
 
-## Source
+## License and attribution
 
-The training implementation is based on [ConCal revision `79e82eb`](https://github.com/Yingjian-Chen/ConCal/tree/79e82ebcc95692e36ae4dc24b083cd5682edbf1d), which builds on verl-agent (GiGPO) and verl. The course repository adds experiment selection, the ablation switches, validation logging, and the report materials. See [LICENSE](LICENSE) and [Notice.txt](Notice.txt).
+The training implementation includes ConCal (base revision `79e82eb`), verl-agent (GiGPO), and verl. See [LICENSE](LICENSE) and [Notice.txt](Notice.txt).
