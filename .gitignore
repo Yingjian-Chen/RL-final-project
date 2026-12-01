@@ -1,0 +1,15 @@
+/data/
+/models/
+/runs/
+/wandb/
+/outputs/
+/.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.py[cod]
+*.log
+*.parquet
+/agent_system/environments/env_package/webshop/webshop/web_agent_site/envs/chromedriver
+

@@ -1,0 +1,9 @@
+model,method,alfworld_success_mean_pct,alfworld_success_sample_sd_pp,webshop_task_score_mean,webshop_task_score_sample_sd,webshop_success_mean_pct,webshop_success_sample_sd_pp
+Qwen2.5-1.5B-Instruct,GRPO,77.86,1.33,84.73,0.49,71.35,2.05
+Qwen2.5-1.5B-Instruct,GiGPO,90.88,0.97,87.94,0.43,73.83,2.30
+Qwen2.5-1.5B-Instruct,GraphGPO,92.71,1.32,89.29,1.48,78.65,3.86
+Qwen2.5-1.5B-Instruct,ConCal,95.31,1.35,90.59,0.83,79.69,3.41
+Qwen2.5-7B-Instruct,GRPO,83.33,2.05,84.31,1.27,75.00,2.78
+Qwen2.5-7B-Instruct,GiGPO,94.27,1.33,86.72,1.44,78.38,1.94
+Qwen2.5-7B-Instruct,GraphGPO,95.31,1.10,86.94,0.68,80.31,1.33
+Qwen2.5-7B-Instruct,ConCal,97.14,0.45,92.92,1.36,85.16,2.07
