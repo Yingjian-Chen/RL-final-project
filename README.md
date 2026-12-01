@@ -12,6 +12,7 @@ Code and supporting results for the course report on **Continuation Calibration 
 | Table 1 · Main comparison | [main.csv](results/main.csv) |
 | Table 2 · Estimator ablation | [ablation.csv](results/ablation.csv) |
 | Figure 3 · Training success curves | [training_curves.pdf](results/training_curves.pdf) |
+| W&B experiment records | [Run index and results](results/wandb/README.md) |
 
 The [results directory](results/) contains the report's aggregate means, sample standard deviations, and training curves. ALFWorld and WebShop success are percentages. WebShop task score is the mean product-match score multiplied by 100. The report uses GRPO, GiGPO, and GraphGPO as comparison methods. The training scripts cover ConCal and the three estimator ablations.
 

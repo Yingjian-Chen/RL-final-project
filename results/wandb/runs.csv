@@ -1,0 +1,13 @@
+benchmark,model,method,seed,run_id,run_name
+ALFWorld,Qwen2.5-1.5B-Instruct,ConCal,123,cac1pqpb,ConCal_ALFWorld_seed123
+ALFWorld,Qwen2.5-1.5B-Instruct,ConCal,456,m71nwcre,ConCal_ALFWorld_seed456
+ALFWorld,Qwen2.5-1.5B-Instruct,ConCal,789,vnx82hc8,ConCal_ALFWorld_seed789
+ALFWorld,Qwen2.5-7B-Instruct,ConCal,123,4uyg8msx,concal_alfworld_qwen25_7b_4gpu_seed123
+ALFWorld,Qwen2.5-7B-Instruct,ConCal,456,pkj2z1za,concal_alfworld_qwen25_7b_4gpu_seed456
+ALFWorld,Qwen2.5-7B-Instruct,ConCal,789,3tqthmmi,concal_alfworld_qwen25_7b_4gpu_seed789
+WebShop,Qwen2.5-1.5B-Instruct,ConCal,123,1fi0ln0j,ConCal_WebShop_seed123
+WebShop,Qwen2.5-1.5B-Instruct,ConCal,456,2njgqxdi,ConCal_WebShop_seed456
+WebShop,Qwen2.5-1.5B-Instruct,ConCal,789,xv4gbp55,ConCal_WebShop_seed789
+WebShop,Qwen2.5-7B-Instruct,ConCal,123,4e9vfenq,concal_webshop_graphgpo_qwen25_7b_4gpu_seed123
+WebShop,Qwen2.5-7B-Instruct,ConCal,456,v67myiz1,concal_webshop_graphgpo_qwen25_7b_4gpu_seed456
+WebShop,Qwen2.5-7B-Instruct,ConCal,789,c7tn2pcd,concal_webshop_graphgpo_qwen25_7b_4gpu_seed789
